@@ -8,19 +8,18 @@ Docker container acting as web server and reverse proxy. It serves the hauslab W
 
 Nginx serves a web page with link to various services:
 
+- Navidrome
 - Grafana
 - Prometheus
 - AdGuard
 - Cockpit
 - Tailscale
 
-The 3 Docker services (Grafana, Prometheus, AdGuard) can be reached only from the same network. 
 
 ## Virtual hosts (Subdomains)
 
-Only Docker services are set as virtual hosts.
-
 - `hauslab`: Hauslab Web UI
+- `navidrome.hauslab`: Navidrome UI
 - `gasmetrics.hauslab`: Gasmetrics server
 - `grafana.hauslab`: Grafana Web UI
 - `prometheus.hauslab`: Prometheus Web UI
