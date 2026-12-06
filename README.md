@@ -68,7 +68,7 @@ Current services:
 
 - ### [navidrome](./services/navidrome)
 
-  Self-hosted music streaming server.
+  Music streaming server.
 
   ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
