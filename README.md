@@ -163,4 +163,4 @@ PasswordAuthentication no
 
 **Continuous Integration**: GitHub Actions builds and pushes the Docker images.
 
-**Continuous Deployment**: [pull-and-run](./scripts/pull-and-run) runs as a cron job, pulling the latest images and redeploying the services.
+**Continuous Deployment**: [pull-and-run](./scripts/pull-and-run) runs as a cron job, pulling the repository and redeploying the services.
