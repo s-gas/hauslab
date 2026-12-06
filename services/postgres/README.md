@@ -10,6 +10,8 @@ Docker container running PostgreSQL database.
 - `gasmetrics`
 - `n8n`
 
+All databases can be accessed with the `s-gas` user.
+
 ## How to run
 
 Create the file to store the password for `s-gas`:
@@ -54,4 +56,10 @@ A possible reason for a wrong password error is having `\n` in the password. To 
 
 ```bash
 printf "<password>" > /secrets/<file_name>
+```
+
+You can get the same output with `echo -n`:
+
+```bash
+echo -n "<password>" > /secrests/<file_name>
 ```
