@@ -5,9 +5,14 @@
 
 Docker container running PostgreSQL database.
 
+## Databases
+
+- `gasmetrics`
+- `n8n`
+
 ## How to run
 
-Create the file to store the password:
+Create the file to store the password for `s-gas`:
 
 ```bash
 mkdir secrets
@@ -24,7 +29,7 @@ docker compose up
 
 The database is configured with the following environment variables:
 - `POSTGRES_PASSWORD_FILE`: path to the Docker secret file containing the password
-- `POSTGRES_USER`: default superuser
+- `POSTGRES_USER`: default superuser (`s-gas`)
 - `POSTGRES_DB`: default database (`gasmetrics`)
 
 ## Connecting
@@ -32,13 +37,13 @@ The database is configured with the following environment variables:
 From inside the postgres container run:
 
 ```bash
-psql -U $POSTGRES_USER -d $POSTGRES_DB
+psql -U $POSTGRES_USER -d <database_name>
 ```
 
 From another container in the same network run:
 
 ```bash
-psql -h postgres -U $POSTGRES_USER -d $POSTGRES_DB
+psql -h postgres -U $POSTGRES_USER -d <database_name>
 ```
 
 ## Troubleshooting
