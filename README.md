@@ -90,6 +90,8 @@ This network is created by the `Makefile` before the containers are started.
 
   Peer-to-peer VPN. The web console can be accessed at `https://console.tailscale.com`.
 
+  The default DNS server is overwritten and `100.67.231.32` is added as nameserver.
+
 ## IP Addresses
 
 LAN:
