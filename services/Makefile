@@ -1,5 +1,4 @@
 up:
-	docker image prune -f
 	docker network create hauslab || true
 	docker compose -f adguard/docker-compose.yaml up -d
 	docker compose -f nginx/docker-compose.yaml up -d
