@@ -14,5 +14,5 @@ The second one (`n8n_encryption_key`) needs to be created. In this directory (`n
 
 ```bash
 mkdir secrets
-openssl rand -hex 32 > secrets/n8n_encryption_key 
+openssl rand -hex 32 > secrets/n8n_encryption_key.txt
 ```

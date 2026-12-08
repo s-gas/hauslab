@@ -30,7 +30,7 @@ volumes:
 
 secrets:
   n8n_encryption_key:
-    file: ./secrets/encryption_key.txt
+    file: ./secrets/n8n_encryption_key.txt
   postgres_password:
     file: ../postgres/secrets/postgres_password.txt
 
