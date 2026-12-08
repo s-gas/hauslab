@@ -1,0 +1,39 @@
+name: n8n
+
+services:
+  n8n:
+    image: n8nio/n8n:3.6
+    container_name: n8n
+    environment:
+      - DB_TYPE=postgresdb
+      - DB_POSTGRESDB_HOST=postgres
+      - DB_POSTGRESDB_PORT=5432
+      - DB_POSTGRESDB_DATABASE=n8n
+      - DB_POSTGRESDB_USER=s-gas
+      - DB_POSTGRESDB_PASSWORD_FILE=/run/secrets/postgres_password
+      - N8N_ENCRYPTION_KEY_FILE=/run/secrets/n8n_encryption_key
+      - GENERIC_TIMEZONE=Europe/Berlin
+      - TZ=Europe/Berlin
+    secrets:
+      - n8n_encryption_key
+      - postgres_password
+    volumes:
+      - n8n_data:/home/node/.n8n
+    restart: unless-stopped
+    networks:
+      - hauslab
+    ports:
+      - '5678:5678'
+
+volumes:
+  n8n_data:
+
+secrets:
+  n8n_encryption_key:
+    file: ./secrets/encryption_key.txt
+  postgres_password:
+    file: ../postgres/secrets/postgres_password.txt
+
+networks:
+  hauslab:
+    external: true
