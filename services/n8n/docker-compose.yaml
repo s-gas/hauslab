@@ -12,6 +12,7 @@ services:
       - DB_POSTGRESDB_USER=s-gas
       - DB_POSTGRESDB_PASSWORD_FILE=/run/secrets/postgres_password
       - N8N_ENCRYPTION_KEY_FILE=/run/secrets/n8n_encryption_key
+      - N8N_SECURE_COOKIE=false
       - GENERIC_TIMEZONE=Europe/Berlin
       - TZ=Europe/Berlin
     secrets:
