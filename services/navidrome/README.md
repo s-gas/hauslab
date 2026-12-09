@@ -15,3 +15,7 @@ This works only if the device is connected to Tailscale.
 ## Music library
 
 The music library is at `/srv/music`.
+
+## Port
+
+The service listens on port `4533`.

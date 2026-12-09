@@ -25,6 +25,7 @@ Nginx serves a web page with link to various services:
 - `prometheus.hauslab`: Prometheus Web UI
 - `adguard.hauslab`: AdGuard Web UI
 - `setup.adguard.hauslab`: AdGuard Initial Setup
+- `n8n.hauslab`: n8n UI
 
 ## How to add a virtual host
 
