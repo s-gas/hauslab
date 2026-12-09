@@ -20,3 +20,6 @@ services:
   navidrome:
     port: 4533
     url: "http://navidrome:4533"
+  n8n:
+    port: 5678
+    url: "http://n8n:5678"
