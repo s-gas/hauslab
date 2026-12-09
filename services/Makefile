@@ -9,7 +9,6 @@ up:
 	docker compose -f svcmonitor/docker-compose.yaml up -d
 	docker compose -f gasmetrics/docker-compose.yaml up -d
 	docker compose -f n8n/docker-compose.yaml up -d
-	docker exec nginx nginx -s reload
 
 down:
 	docker compose -f n8n/docker-compose.yaml down
