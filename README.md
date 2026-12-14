@@ -78,7 +78,7 @@ Since every service has its own `docker-compose.yaml`, communication is enabled 
 
 This network is created by the `Makefile` before the containers are started.
 
-## Non-default Host Services (`systemd`)
+## Host Services (`systemd`)
 
 - ### NetworkManager (`NetworkManager.service`)
 
@@ -86,11 +86,9 @@ This network is created by the `Makefile` before the containers are started.
   
   The web console is accessible at `https://cockpit.hauslab:9090`.
 
-- ### Tailscale (`tailscaled.service`)
+- ### [tailscale](./services/tailscale) (`tailscaled.service`)
 
-  Peer-to-peer VPN. The web console can be accessed at `https://console.tailscale.com`.
-
-  The default DNS server is overwritten and `100.67.231.32` is added as nameserver.
+  Peer-to-peer VPN.
 
 ## IP Addresses
 
