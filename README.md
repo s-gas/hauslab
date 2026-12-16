@@ -72,12 +72,6 @@ Current services:
 
   ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-## Docker Network
-
-Since every service has its own `docker-compose.yaml`, communication is enabled through an external Docker network.
-
-This network is created by the `Makefile` before the containers are started.
-
 ## Host Services (`systemd`)
 
 - ### NetworkManager (`NetworkManager.service`)
@@ -89,6 +83,10 @@ This network is created by the `Makefile` before the containers are started.
 - ### [tailscale](./services/tailscale) (`tailscaled.service`)
 
   Peer-to-peer VPN.
+
+- ### [samba](./services/samba) (`smbd.service`)
+
+  SMB file sharing service.
 
 ## IP Addresses
 
