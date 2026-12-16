@@ -127,6 +127,7 @@ The following ports are exposed on the host machine:
 | 53   |  TCP     | DNS (AdGuard)  |
 | 53   |  UDP     | DNS (AdGuard)  |
 | 80   |  TCP     | Nginx          |
+| 445  |  TCP     | SMB (Samba)    |
 | 9090 |  TCP     | Cockpit        |
 
 ## SSH
